@@ -67,8 +67,7 @@ with DAG(
         ...,
     ):
         ...
-```
-
+    ```
 
 ## ExternalTaskSensor 보다 좋은 이유?
 1. 리소스 효율성: 
